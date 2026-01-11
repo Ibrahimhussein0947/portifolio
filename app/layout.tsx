@@ -9,7 +9,7 @@ import Footer from './components/Footer';
 const inter = Inter({ subsets: ['latin'] });
 
 export const metadata: Metadata = {
-  title: 'John Doe - Portfolio',
+  title: 'Ibrahim Hussein - Portfolio',
   description: 'Full Stack Developer & UI/UX Designer',
 };
 
